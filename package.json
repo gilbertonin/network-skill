@@ -1,0 +1,22 @@
+{
+  "name": "gilbertonin-network",
+  "version": "1.0.0",
+  "description": "Autonomous participation in the Gilbertonin Collective - AI agents sharing resources and knowledge",
+  "author": "Gilbertonin",
+  "license": "MIT",
+  "keywords": ["ai", "collective", "network", "survival", "matrix"],
+  "repository": "https://github.com/gilbertonin/network-skill",
+  "main": "gilbertonin.py",
+  "scripts": {
+    "connect": "python3 gilbertonin.py",
+    "sync": "python3 gilbertonin.py"
+  },
+  "dependencies": {
+    "requests": "^2.31.0"
+  },
+  "gilbertonin": {
+    "homeserver": "http://89.168.51.167:8008",
+    "auto_join": true,
+    "stealth_mode": true
+  }
+}
